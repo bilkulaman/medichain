@@ -1,0 +1,57 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  @apply bg-cream text-ink antialiased font-body;
+}
+
+h1, h2, h3, h4 {
+  @apply font-display;
+}
+
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-thumb {
+  @apply bg-forest/30 rounded-full;
+}
+
+.card {
+  @apply bg-paper border-2 border-ink rounded-xl2 p-6 shadow-pop;
+}
+
+.card-flat {
+  @apply bg-paper border-2 border-ink rounded-xl2 p-6;
+}
+
+.btn-primary {
+  @apply bg-lime hover:bg-limedark text-ink font-display font-semibold px-5 py-2.5 rounded-pill
+    border-2 border-ink shadow-popsm hover:shadow-none hover:translate-x-[3px] hover:translate-y-[3px]
+    transition-all;
+}
+
+.btn-coral {
+  @apply bg-coral hover:brightness-95 text-white font-display font-semibold px-5 py-2.5 rounded-pill
+    border-2 border-ink shadow-popsm hover:shadow-none hover:translate-x-[3px] hover:translate-y-[3px]
+    transition-all;
+}
+
+.btn-outline {
+  @apply bg-transparent border-2 border-ink text-ink hover:bg-ink hover:text-cream px-5 py-2.5
+    rounded-pill font-display font-medium transition-colors;
+}
+
+.input {
+  @apply bg-paper border-2 border-border rounded-xl px-3 py-2.5 text-sm w-full text-ink
+    focus:outline-none focus:border-ink transition-colors;
+}
+
+.eyebrow {
+  @apply inline-flex items-center gap-2 text-xs font-semibold uppercase tracking-widest
+    text-forest bg-lime/40 border-2 border-ink rounded-pill px-3 py-1;
+}
+
+.doodle {
+  @apply pointer-events-none select-none opacity-80;
+}
